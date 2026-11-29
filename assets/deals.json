@@ -1,51 +1,43 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "origin": "Новосибирск",
  "source": "aviasales.ru/hottickets/ovb",
  "deals": [
   {
-   "city": "Алматы",
-   "country": "KZ",
-   "iata": "ALA",
-   "date": "2027-01-11",
-   "price": 7977,
-   "old_price": 10595,
+   "city": "Фергана",
+   "country": "UZ",
+   "iata": "FEG",
+   "date": "2027-01-09",
+   "price": 7684,
+   "old_price": 17564,
    "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/0hLS2pkV?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/FdugxdZS?erid=2VtzqujsAy3"
   },
   {
-   "city": "Ош",
-   "country": "KG",
-   "iata": "OSS",
-   "date": "2026-12-04",
-   "price": 12370,
-   "old_price": 19054,
+   "city": "Дубай",
+   "country": "AE",
+   "iata": "DWC",
+   "date": "2026-12-03",
+   "price": 15472,
+   "old_price": 35455,
    "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/MA9xI3cy?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/L6zAHfNZ?erid=2VtzqujsAy3"
   },
   {
-   "city": "Санкт-Петербург",
+   "city": "Сочи",
    "country": "RU",
-   "iata": "LED",
-   "date": "2026-12-14",
-   "price": 7140,
-   "old_price": 9938,
-   "airline": "Smartavia",
+   "iata": "AER",
+   "date": "2026-12-03",
+   "price": 4817,
+   "old_price": 9640,
+   "airline": "Россия",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/qOrpzFGG?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/uwvCI7Qh?erid=2VtzqujsAy3"
   }
  ],
  "history": [
-  {
-   "date": "2026-11-21",
-   "keys": [
-    "VN",
-    "KZ",
-    "RU:Сочи"
-   ]
-  },
   {
    "date": "2026-11-22",
    "keys": [
@@ -92,6 +84,14 @@
     "KZ",
     "KG",
     "RU:Санкт-Петербург"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "keys": [
+    "UZ",
+    "AE",
+    "RU:Сочи"
    ]
   }
  ]
