@@ -1,51 +1,43 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "origin": "Новосибирск",
  "source": "aviasales.ru/hottickets/ovb",
  "deals": [
   {
-   "city": "Фергана",
+   "city": "Ереван",
+   "country": "AM",
+   "iata": "EVN",
+   "date": "2026-12-08",
+   "price": 12955,
+   "old_price": 21831,
+   "airline": "Победа",
+   "transfers": 0,
+   "url": "https://aviasales.tpk.mx/prh1iiAZ?erid=2VtzqujsAy3"
+  },
+  {
+   "city": "Самарканд",
    "country": "UZ",
-   "iata": "FEG",
-   "date": "2027-01-09",
-   "price": 7684,
-   "old_price": 17564,
+   "iata": "SKD",
+   "date": "2027-01-10",
+   "price": 8584,
+   "old_price": 23232,
    "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/FdugxdZS?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/DnLOKI4N?erid=2VtzqujsAy3"
   },
   {
-   "city": "Дубай",
-   "country": "AE",
-   "iata": "DWC",
-   "date": "2026-12-03",
-   "price": 15472,
-   "old_price": 35455,
-   "airline": "S7 Airlines",
-   "transfers": 0,
-   "url": "https://aviasales.tpk.mx/L6zAHfNZ?erid=2VtzqujsAy3"
-  },
-  {
-   "city": "Сочи",
+   "city": "Краснодар",
    "country": "RU",
-   "iata": "AER",
-   "date": "2026-12-03",
-   "price": 4817,
-   "old_price": 9640,
-   "airline": "Россия",
+   "iata": "KRR",
+   "date": "2026-12-02",
+   "price": 10077,
+   "old_price": 15076,
+   "airline": "Аэрофлот",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/uwvCI7Qh?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/zSaAKhIu?erid=2VtzqujsAy3"
   }
  ],
  "history": [
-  {
-   "date": "2026-11-22",
-   "keys": [
-    "AE",
-    "UZ",
-    "RU:Москва"
-   ]
-  },
   {
    "date": "2026-11-23",
    "keys": [
@@ -92,6 +84,14 @@
     "UZ",
     "AE",
     "RU:Сочи"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "keys": [
+    "AM",
+    "UZ",
+    "RU:Краснодар"
    ]
   }
  ]
