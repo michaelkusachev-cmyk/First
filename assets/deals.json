@@ -1,51 +1,43 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "origin": "Новосибирск",
  "source": "aviasales.ru/hottickets/ovb",
  "deals": [
   {
-   "city": "Самарканд",
-   "country": "UZ",
-   "iata": "SKD",
-   "date": "2027-01-14",
-   "price": 8637,
-   "old_price": 22327,
+   "city": "Ош",
+   "country": "KG",
+   "iata": "OSS",
+   "date": "2026-12-08",
+   "price": 10150,
+   "old_price": 19120,
    "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/kwkb60yg?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/mqvXS3jv?erid=2VtzqujsAy3"
   },
   {
-   "city": "Санья",
-   "country": "CN",
-   "iata": "SYX",
-   "date": "2026-12-03",
-   "price": 19027,
-   "old_price": 41086,
-   "airline": "Аэрофлот",
+   "city": "Баку",
+   "country": "AZ",
+   "iata": "GYD",
+   "date": "2026-12-15",
+   "price": 14614,
+   "old_price": 26981,
+   "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/AvXxQeIy?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/nIfh6ZUa?erid=2VtzqujsAy3"
   },
   {
-   "city": "Сочи",
+   "city": "Норильск",
    "country": "RU",
-   "iata": "AER",
-   "date": "2026-12-04",
-   "price": 3210,
-   "old_price": 9379,
-   "airline": "Россия",
+   "iata": "NSK",
+   "date": "2026-12-14",
+   "price": 10621,
+   "old_price": 29216,
+   "airline": "NordStar",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/lZrQsBKi?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/CHVh6aIF?erid=2VtzqujsAy3"
   }
  ],
  "history": [
-  {
-   "date": "2026-11-27",
-   "keys": [
-    "AM",
-    "AZ",
-    "RU:Москва"
-   ]
-  },
   {
    "date": "2026-11-28",
    "keys": [
@@ -92,6 +84,14 @@
     "UZ",
     "CN",
     "RU:Сочи"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "keys": [
+    "KG",
+    "AZ",
+    "RU:Норильск"
    ]
   }
  ]
