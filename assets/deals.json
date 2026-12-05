@@ -1,51 +1,43 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "origin": "Новосибирск",
  "source": "aviasales.ru/hottickets/ovb",
  "deals": [
   {
-   "city": "Ош",
-   "country": "KG",
-   "iata": "OSS",
+   "city": "Дубай",
+   "country": "AE",
+   "iata": "DXB",
+   "date": "2026-12-07",
+   "price": 17831,
+   "old_price": 33676,
+   "airline": "S7 Airlines",
+   "transfers": 0,
+   "url": "https://aviasales.tpk.mx/UIEsJfGT?erid=2VtzqujsAy3"
+  },
+  {
+   "city": "Стамбул",
+   "country": "TR",
+   "iata": "IST",
    "date": "2026-12-08",
-   "price": 10150,
-   "old_price": 19120,
-   "airline": "S7 Airlines",
+   "price": 11315,
+   "old_price": 23924,
+   "airline": "AZUR Air",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/mqvXS3jv?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/IWJxU1Tu?erid=2VtzqujsAy3"
   },
   {
-   "city": "Баку",
-   "country": "AZ",
-   "iata": "GYD",
-   "date": "2026-12-15",
-   "price": 14614,
-   "old_price": 26981,
-   "airline": "S7 Airlines",
-   "transfers": 0,
-   "url": "https://aviasales.tpk.mx/nIfh6ZUa?erid=2VtzqujsAy3"
-  },
-  {
-   "city": "Норильск",
+   "city": "Мирный",
    "country": "RU",
-   "iata": "NSK",
-   "date": "2026-12-14",
-   "price": 10621,
-   "old_price": 29216,
-   "airline": "NordStar",
+   "iata": "MJZ",
+   "date": "2026-12-07",
+   "price": 5213,
+   "old_price": 24341,
+   "airline": "Алроса",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/CHVh6aIF?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/mFAC6lQQ?erid=2VtzqujsAy3"
   }
  ],
  "history": [
-  {
-   "date": "2026-11-28",
-   "keys": [
-    "KZ",
-    "KG",
-    "RU:Санкт-Петербург"
-   ]
-  },
   {
    "date": "2026-11-29",
    "keys": [
@@ -92,6 +84,14 @@
     "KG",
     "AZ",
     "RU:Норильск"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "keys": [
+    "AE",
+    "TR",
+    "RU:Мирный"
    ]
   }
  ]
