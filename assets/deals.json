@@ -1,51 +1,43 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "origin": "Новосибирск",
  "source": "aviasales.ru/hottickets/ovb",
  "deals": [
   {
-   "city": "Дубай",
-   "country": "AE",
-   "iata": "DXB",
-   "date": "2026-12-07",
-   "price": 17831,
-   "old_price": 33676,
+   "city": "Чэнду",
+   "country": "CN",
+   "iata": "TFU",
+   "date": "2027-01-21",
+   "price": 11404,
+   "old_price": 35260,
    "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/UIEsJfGT?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/ypvLUyq6?erid=2VtzqujsAy3"
   },
   {
-   "city": "Стамбул",
-   "country": "TR",
-   "iata": "IST",
-   "date": "2026-12-08",
-   "price": 11315,
-   "old_price": 23924,
-   "airline": "AZUR Air",
+   "city": "Самарканд",
+   "country": "UZ",
+   "iata": "SKD",
+   "date": "2027-01-14",
+   "price": 8586,
+   "old_price": 21506,
+   "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/IWJxU1Tu?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/kwkb60yg?erid=2VtzqujsAy3"
   },
   {
-   "city": "Мирный",
+   "city": "Салехард",
    "country": "RU",
-   "iata": "MJZ",
-   "date": "2026-12-07",
-   "price": 5213,
-   "old_price": 24341,
-   "airline": "Алроса",
+   "iata": "SLY",
+   "date": "2026-12-10",
+   "price": 8500,
+   "old_price": 22090,
+   "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/mFAC6lQQ?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/FjiNyrUP?erid=2VtzqujsAy3"
   }
  ],
  "history": [
-  {
-   "date": "2026-11-29",
-   "keys": [
-    "UZ",
-    "AE",
-    "RU:Сочи"
-   ]
-  },
   {
    "date": "2026-11-30",
    "keys": [
@@ -92,6 +84,14 @@
     "AE",
     "TR",
     "RU:Мирный"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "keys": [
+    "CN",
+    "UZ",
+    "RU:Салехард"
    ]
   }
  ]
