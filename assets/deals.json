@@ -1,51 +1,43 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "origin": "Новосибирск",
  "source": "aviasales.ru/hottickets/ovb",
  "deals": [
   {
-   "city": "Чэнду",
-   "country": "CN",
-   "iata": "TFU",
-   "date": "2027-01-21",
-   "price": 11404,
-   "old_price": 35260,
-   "airline": "S7 Airlines",
-   "transfers": 0,
-   "url": "https://aviasales.tpk.mx/ypvLUyq6?erid=2VtzqujsAy3"
-  },
-  {
-   "city": "Самарканд",
-   "country": "UZ",
-   "iata": "SKD",
+   "city": "Ош",
+   "country": "KG",
+   "iata": "OSS",
    "date": "2027-01-14",
-   "price": 8586,
-   "old_price": 21506,
+   "price": 9161,
+   "old_price": 15603,
    "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/kwkb60yg?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/uawAQPOw?erid=2VtzqujsAy3"
   },
   {
-   "city": "Салехард",
-   "country": "RU",
-   "iata": "SLY",
-   "date": "2026-12-10",
-   "price": 8500,
-   "old_price": 22090,
+   "city": "Баку",
+   "country": "AZ",
+   "iata": "GYD",
+   "date": "2027-01-12",
+   "price": 14464,
+   "old_price": 18176,
    "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/FjiNyrUP?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/tcrSZ5kN?erid=2VtzqujsAy3"
+  },
+  {
+   "city": "Сочи",
+   "country": "RU",
+   "iata": "AER",
+   "date": "2026-12-09",
+   "price": 4282,
+   "old_price": 9129,
+   "airline": "Россия",
+   "transfers": 0,
+   "url": "https://aviasales.tpk.mx/IOezfsaf?erid=2VtzqujsAy3"
   }
  ],
  "history": [
-  {
-   "date": "2026-11-30",
-   "keys": [
-    "AM",
-    "UZ",
-    "RU:Краснодар"
-   ]
-  },
   {
    "date": "2026-12-01",
    "keys": [
@@ -92,6 +84,14 @@
     "CN",
     "UZ",
     "RU:Салехард"
+   ]
+  },
+  {
+   "date": "2026-12-07",
+   "keys": [
+    "KG",
+    "AZ",
+    "RU:Сочи"
    ]
   }
  ]
