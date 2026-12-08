@@ -1,51 +1,43 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "origin": "Новосибирск",
  "source": "aviasales.ru/hottickets/ovb",
  "deals": [
   {
-   "city": "Ош",
-   "country": "KG",
-   "iata": "OSS",
-   "date": "2027-01-14",
-   "price": 9161,
-   "old_price": 15603,
-   "airline": "S7 Airlines",
+   "city": "Фукуок",
+   "country": "VN",
+   "iata": "PQC",
+   "date": "2026-12-11",
+   "price": 18972,
+   "old_price": 58414,
+   "airline": "Vietjet",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/uawAQPOw?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/lDDZ6rhe?erid=2VtzqujsAy3"
   },
   {
-   "city": "Баку",
-   "country": "AZ",
-   "iata": "GYD",
-   "date": "2027-01-12",
-   "price": 14464,
-   "old_price": 18176,
+   "city": "Алматы",
+   "country": "KZ",
+   "iata": "ALA",
+   "date": "2026-12-12",
+   "price": 7973,
+   "old_price": 15560,
    "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/tcrSZ5kN?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/0xKqS8Ds?erid=2VtzqujsAy3"
   },
   {
-   "city": "Сочи",
+   "city": "Мирный",
    "country": "RU",
-   "iata": "AER",
-   "date": "2026-12-09",
-   "price": 4282,
-   "old_price": 9129,
-   "airline": "Россия",
+   "iata": "MJZ",
+   "date": "2026-12-10",
+   "price": 5222,
+   "old_price": 23801,
+   "airline": "Алроса",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/IOezfsaf?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/DFv5Yzu4?erid=2VtzqujsAy3"
   }
  ],
  "history": [
-  {
-   "date": "2026-12-01",
-   "keys": [
-    "KG",
-    "KZ",
-    "RU:Норильск"
-   ]
-  },
   {
    "date": "2026-12-02",
    "keys": [
@@ -92,6 +84,14 @@
     "KG",
     "AZ",
     "RU:Сочи"
+   ]
+  },
+  {
+   "date": "2026-12-08",
+   "keys": [
+    "VN",
+    "KZ",
+    "RU:Мирный"
    ]
   }
  ]
