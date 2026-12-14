@@ -18,9 +18,7 @@ jobs:
       - name: Аватарки
         run: |
           S=padel-sibhl/img/otchety/2026-12-12-lyubitel
-          for p in 155:nefedov 156:kokh 157:repina 158:repin 159:makhmudov 160:burde 161:tarankov 162:shevkoplyas 163:efremov 164:lyadov; do
-            python3 tools/padel-photo/padel_photo.py $S/${p%%:*}.jpg ${p##*:}
-          done
+          python3 tools/padel-photo/padel_photo.py $S/157.jpg repina --face 430 430 220 220
       - name: Закоммитить
         run: |
           git config user.name "github-actions"
