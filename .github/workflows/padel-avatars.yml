@@ -18,9 +18,7 @@ jobs:
       - name: Аватарки
         run: |
           O=padel-sibhl/img/otchety
-          for p in 2026-12-13-profi/029:semyaninov 2026-12-13-profi/067:bredikhin 2026-12-13-profi/054:mosman 2026-12-12-lyubitel/018:kilchik 2026-12-14-master/005:meshalkin 2026-12-14-master/070:balakhnichev 2026-12-14-master/079:romanov 2026-12-14-master/080:khodakov 2026-12-14-master/100:tambovtsev 2026-12-14-master/084:ognev 2026-12-14-master/096:danilevich; do
-            python3 tools/padel-photo/padel_photo.py $O/${p%%:*}.jpg ${p##*:} || echo "FAIL ${p##*:}"
-          done
+          python3 tools/padel-photo/padel_photo.py $O/2026-12-14-master/096.jpg danilevich --face 500 395 110 90
       - name: Закоммитить
         run: |
           git config user.name "github-actions"
