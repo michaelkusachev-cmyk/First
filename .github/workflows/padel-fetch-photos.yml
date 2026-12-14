@@ -1,0 +1,26 @@
+# Одноразовое: скачать фотоотчёты с Яндекс.Диска в padel-sibhl/img/otchety. После загрузки файл удаляется.
+name: Падел — фотоотчёты с Яндекс.Диска
+
+on:
+  push:
+    branches: [claude/youthful-goldberg-ogf99b]
+    paths: ['.github/workflows/padel-fetch-photos.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: python3 tools/padel-photo/fetch_yadisk.py "https://disk.yandex.ru/d/u0jhXW_qY9w6Fw" padel-sibhl/img/otchety
+      - name: Закоммитить
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add padel-sibhl/img/otchety
+          git commit -m "padel-sibhl: фото отчётов с Яндекс.Диска"
+          git push
