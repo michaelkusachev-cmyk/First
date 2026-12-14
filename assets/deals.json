@@ -1,51 +1,43 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-14",
  "origin": "Новосибирск",
  "source": "aviasales.ru/hottickets/ovb",
  "deals": [
   {
-   "city": "Ташкент",
-   "country": "UZ",
-   "iata": "TAS",
-   "date": "2027-01-11",
-   "price": 6123,
-   "old_price": 17093,
-   "airline": "Centrum Air",
-   "transfers": 0,
-   "url": "https://aviasales.tpk.mx/9paoyw8h?erid=2VtzqujsAy3"
-  },
-  {
-   "city": "Чэнду",
-   "country": "CN",
-   "iata": "TFU",
-   "date": "2027-01-25",
-   "price": 12034,
-   "old_price": 36177,
+   "city": "Ош",
+   "country": "KG",
+   "iata": "OSS",
+   "date": "2026-12-20",
+   "price": 9107,
+   "old_price": 18585,
    "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/yDNAaKaB?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/44n1G9Dm?erid=2VtzqujsAy3"
   },
   {
-   "city": "Москва",
-   "country": "RU",
-   "iata": "SVO",
-   "date": "2026-12-15",
-   "price": 5031,
-   "old_price": 6389,
-   "airline": "Победа",
+   "city": "Алматы",
+   "country": "KZ",
+   "iata": "ALA",
+   "date": "2027-01-11",
+   "price": 7970,
+   "old_price": 10123,
+   "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/4b4OOJep?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/0hLS2pkV?erid=2VtzqujsAy3"
+  },
+  {
+   "city": "Норильск",
+   "country": "RU",
+   "iata": "NSK",
+   "date": "2026-12-25",
+   "price": 10737,
+   "old_price": 27546,
+   "airline": "NordStar",
+   "transfers": 0,
+   "url": "https://aviasales.tpk.mx/tIQ6FyG1?erid=2VtzqujsAy3"
   }
  ],
  "history": [
-  {
-   "date": "2026-12-06",
-   "keys": [
-    "CN",
-    "UZ",
-    "RU:Салехард"
-   ]
-  },
   {
    "date": "2026-12-07",
    "keys": [
@@ -92,6 +84,14 @@
     "UZ",
     "CN",
     "RU:Москва"
+   ]
+  },
+  {
+   "date": "2026-12-14",
+   "keys": [
+    "KG",
+    "KZ",
+    "RU:Норильск"
    ]
   }
  ]
