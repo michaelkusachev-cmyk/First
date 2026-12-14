@@ -1,0 +1,30 @@
+# Одноразовое: аватарки игроков (rembg) из фотоотчёта 12.12. После загрузки файл удаляется.
+name: Падел — аватарки игроков
+
+on:
+  push:
+    branches: [claude/youthful-goldberg-ogf99b]
+    paths: ['.github/workflows/padel-avatars.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  avatars:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -r tools/padel-photo/requirements.txt
+      - name: Аватарки
+        run: |
+          S=padel-sibhl/img/otchety/2026-12-12-lyubitel
+          for p in 155:nefedov 156:kokh 157:repina 158:repin 159:makhmudov 160:burde 161:tarankov 162:shevkoplyas 163:efremov 164:lyadov; do
+            python3 tools/padel-photo/padel_photo.py $S/${p%%:*}.jpg ${p##*:}
+          done
+      - name: Закоммитить
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add padel-sibhl/img/*.jpg
+          git commit -m "padel-sibhl: аватарки Любителя (rembg)"
+          git push
