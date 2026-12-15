@@ -1,0 +1,25 @@
+# Одноразовое: аватарка игрока (rembg). После загрузки файл удаляется.
+name: Падел — аватарки игроков
+
+on:
+  push:
+    branches: [claude/youthful-goldberg-ogf99b]
+    paths: ['.github/workflows/padel-avatars.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  avatars:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -r tools/padel-photo/requirements.txt
+      - run: python3 tools/padel-photo/padel_photo.py tools/padel-photo/src/kolesov.jpg kolesov --face 265 220 185 150
+      - name: Закоммитить
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add padel-sibhl/img/*.jpg
+          git commit -m "padel-sibhl: аватарка Колесова (rembg)"
+          git push
