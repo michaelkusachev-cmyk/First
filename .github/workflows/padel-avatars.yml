@@ -16,12 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install -r tools/padel-photo/requirements.txt
       - run: |
-          S=tools/padel-photo/src
-          python3 tools/padel-photo/padel_photo.py $S/voropaev.jpg voropaev --face 125 240 185 230
-          python3 tools/padel-photo/padel_photo.py $S/dergilev.jpg dergilev --face 470 150 170 170
-          python3 tools/padel-photo/padel_photo.py $S/kiselev.jpg kiselev --face 260 560 350 300
-          python3 tools/padel-photo/padel_photo.py $S/belyaevskiy.jpg belyaevskiy --face 350 320 190 200
-          python3 tools/padel-photo/padel_photo.py $S/rakhmanin.jpg rakhmanin --face 390 320 390 290
+          python3 tools/padel-photo/padel_photo.py tools/padel-photo/src/belyaevskiy.jpg belyaevskiy
       - name: Закоммитить
         run: |
           git config user.name "github-actions"
