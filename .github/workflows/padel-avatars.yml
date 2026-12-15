@@ -1,0 +1,27 @@
+# Одноразовое: аватарки игроков (rembg). После загрузки файл удаляется.
+name: Падел — аватарки игроков
+
+on:
+  push:
+    branches: [claude/youthful-goldberg-ogf99b]
+    paths: ['.github/workflows/padel-avatars.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  avatars:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -r tools/padel-photo/requirements.txt
+      - run: |
+          python3 tools/padel-photo/padel_photo.py tools/padel-photo/src/targonya.jpg targonya --face 260 140 210 200
+          python3 tools/padel-photo/padel_photo.py tools/padel-photo/src/shevtsova.jpg shevtsova --face 300 245 75 85
+      - name: Закоммитить
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add padel-sibhl/img/*.jpg
+          git commit -m "padel-sibhl: аватарки Таргони и Шевцовой (rembg)"
+          git push
