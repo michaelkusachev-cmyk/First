@@ -1,51 +1,43 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "origin": "Новосибирск",
  "source": "aviasales.ru/hottickets/ovb",
  "deals": [
   {
-   "city": "Душанбе",
-   "country": "TJ",
-   "iata": "DYU",
-   "date": "2027-01-20",
-   "price": 8211,
-   "old_price": 15992,
-   "airline": "S7 Airlines",
-   "transfers": 0,
-   "url": "https://aviasales.tpk.mx/L1RJfYtl?erid=2VtzqujsAy3"
-  },
-  {
-   "city": "Баку",
-   "country": "AZ",
-   "iata": "GYD",
+   "city": "Чэнду",
+   "country": "CN",
+   "iata": "TFU",
    "date": "2027-01-14",
-   "price": 14310,
-   "old_price": 23032,
+   "price": 13976,
+   "old_price": 51251,
    "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/diOfYdIm?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/TPXYXCDa?erid=2VtzqujsAy3"
   },
   {
-   "city": "Сочи",
+   "city": "Ташкент",
+   "country": "UZ",
+   "iata": "TAS",
+   "date": "2027-01-07",
+   "price": 6904,
+   "old_price": 19435,
+   "airline": "Centrum Air",
+   "transfers": 0,
+   "url": "https://aviasales.tpk.mx/z91URIdd?erid=2VtzqujsAy3"
+  },
+  {
+   "city": "Москва",
    "country": "RU",
-   "iata": "AER",
-   "date": "2027-01-14",
-   "price": 10700,
-   "old_price": 14087,
-   "airline": "Россия",
+   "iata": "SVO",
+   "date": "2026-12-26",
+   "price": 4349,
+   "old_price": 5905,
+   "airline": "Победа",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/TIOxy8Mu?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/FCi2G1ub?erid=2VtzqujsAy3"
   }
  ],
  "history": [
-  {
-   "date": "2026-12-18",
-   "keys": [
-    "TJ",
-    "AZ",
-    "RU:Норильск"
-   ]
-  },
   {
    "date": "2026-12-19",
    "keys": [
@@ -92,6 +84,14 @@
     "TJ",
     "AZ",
     "RU:Сочи"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "keys": [
+    "CN",
+    "UZ",
+    "RU:Москва"
    ]
   }
  ]
