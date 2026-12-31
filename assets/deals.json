@@ -1,51 +1,43 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "origin": "Новосибирск",
  "source": "aviasales.ru/hottickets/ovb",
  "deals": [
   {
-   "city": "Душанбе",
-   "country": "TJ",
-   "iata": "DYU",
-   "date": "2027-01-13",
-   "price": 8080,
-   "old_price": 19107,
+   "city": "Чэнду",
+   "country": "CN",
+   "iata": "TFU",
+   "date": "2027-01-14",
+   "price": 13800,
+   "old_price": 53286,
    "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/nbYwF0nJ?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/TPXYXCDa?erid=2VtzqujsAy3"
   },
   {
-   "city": "Ош",
-   "country": "KG",
-   "iata": "OSS",
-   "date": "2027-01-08",
-   "price": 8875,
-   "old_price": 17713,
-   "airline": "S7 Airlines",
+   "city": "Ташкент",
+   "country": "UZ",
+   "iata": "TAS",
+   "date": "2027-01-11",
+   "price": 6850,
+   "old_price": 19837,
+   "airline": "Centrum Air",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/5no3p8jd?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/9paoyw8h?erid=2VtzqujsAy3"
   },
   {
-   "city": "Сочи",
+   "city": "Санкт-Петербург",
    "country": "RU",
-   "iata": "AER",
-   "date": "2027-01-20",
-   "price": 10702,
-   "old_price": 13940,
-   "airline": "Россия",
+   "iata": "LED",
+   "date": "2027-01-01",
+   "price": 9599,
+   "old_price": 12948,
+   "airline": "Nordwind Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/fhSJQ1Pu?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/8OWSUheI?erid=2VtzqujsAy3"
   }
  ],
  "history": [
-  {
-   "date": "2026-12-24",
-   "keys": [
-    "TJ",
-    "AZ",
-    "RU:Сочи"
-   ]
-  },
   {
    "date": "2026-12-25",
    "keys": [
@@ -92,6 +84,14 @@
     "TJ",
     "KG",
     "RU:Сочи"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "keys": [
+    "CN",
+    "UZ",
+    "RU:Санкт-Петербург"
    ]
   }
  ]
