@@ -1,51 +1,43 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "origin": "Новосибирск",
  "source": "aviasales.ru/hottickets/ovb",
  "deals": [
   {
-   "city": "Дубай",
-   "country": "AE",
-   "iata": "DXB",
-   "date": "2027-01-23",
-   "price": 18313,
-   "old_price": 22569,
+   "city": "Душанбе",
+   "country": "TJ",
+   "iata": "DYU",
+   "date": "2027-01-18",
+   "price": 8080,
+   "old_price": 18441,
    "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/dTnDNemZ?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/Lb9B19so?erid=2VtzqujsAy3"
   },
   {
-   "city": "Стамбул",
-   "country": "TR",
-   "iata": "IST",
-   "date": "2027-01-05",
-   "price": 17845,
-   "old_price": 20556,
-   "airline": "AZUR Air",
+   "city": "Ош",
+   "country": "KG",
+   "iata": "OSS",
+   "date": "2027-01-10",
+   "price": 8875,
+   "old_price": 17519,
+   "airline": "S7 Airlines",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/Ag3kWbYP?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/CxB2psNo?erid=2VtzqujsAy3"
   },
   {
-   "city": "Красноярск",
+   "city": "Сочи",
    "country": "RU",
-   "iata": "KJA",
-   "date": "2027-01-19",
-   "price": 3193,
-   "old_price": 7384,
-   "airline": "NordStar",
+   "iata": "AER",
+   "date": "2027-01-20",
+   "price": 10702,
+   "old_price": 12741,
+   "airline": "Россия",
    "transfers": 0,
-   "url": "https://aviasales.tpk.mx/SDqrWQ4b?erid=2VtzqujsAy3"
+   "url": "https://aviasales.tpk.mx/fhSJQ1Pu?erid=2VtzqujsAy3"
   }
  ],
  "history": [
-  {
-   "date": "2026-12-26",
-   "keys": [
-    "TR",
-    "AE",
-    "RU:Красноярск"
-   ]
-  },
   {
    "date": "2026-12-27",
    "keys": [
@@ -92,6 +84,14 @@
     "AE",
     "TR",
     "RU:Красноярск"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "keys": [
+    "TJ",
+    "KG",
+    "RU:Сочи"
    ]
   }
  ]
